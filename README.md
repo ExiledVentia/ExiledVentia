@@ -13,3 +13,7 @@ I'm Ozma. I'm pretty average at everything I do. I wouldn't call myself a specia
 ### I'm the #1 [Kei Karuizawa](https://you-zitsu.fandom.com/wiki/Kei_Karuizawa) fan in Indonesia.
 
 <img src="https://kei.moe/assets/images/gallery/LN_Y2_v45/LN_2nd_Vol_4.5-02.jpg" width="720">
+
+---
+
+https://ozmatwsite.pages.dev/
